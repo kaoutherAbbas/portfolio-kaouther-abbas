@@ -602,3 +602,32 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);font-size:
         padding: 9px;
     }
 }
+
+
+
+
+
+
+
+/* CORRECTION CIBLEE DE LA SECTION SKILLS */
+
+#skills {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+#skills .sk,
+#skills #sk {
+    display: grid !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+}
+
+#skills .sk > .card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+}
