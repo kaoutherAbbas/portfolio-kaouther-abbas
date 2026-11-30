@@ -631,3 +631,21 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);font-size:
     min-width: 0 !important;
     max-width: none !important;
 }
+
+
+
+
+
+
+
+
+
+#skills {
+    background: rgba(255, 0, 0, 0.15) !important;
+    outline: 2px solid red !important;
+}
+
+#skills .sk > .card {
+    background: rgba(0, 255, 0, 0.15) !important;
+    outline: 2px solid lime !important;
+}
