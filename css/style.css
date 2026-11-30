@@ -509,21 +509,12 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);font-size:
     .image_can1,
     .image_can11,
     .image_robot,
-    .image-greenwall {
-        width: 100%;
-        max-width: 100%;
-        margin: 16px auto;
-    }
+    .image-greenwall,
 
     .image-medical img,
     .image_can img,
     .image_robot img,
-    .image-greenwall img {
-        display: block;
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-    }
+    .image-greenwall img,
 
     /* Vidéos */
     .project-video {
