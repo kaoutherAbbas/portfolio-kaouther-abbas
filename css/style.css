@@ -318,3 +318,77 @@ footer{position:relative;z-index:1;text-align:center;color:var(--mut);font-size:
     object-fit: contain;
     display: block;
 }
+
+
+
+
+/* ===== ADAPTATION MOBILE : PHOTOS ET VIDÉOS ===== */
+
+@media (max-width: 600px) {
+
+    /* Cartes des projets */
+    .proj .card {
+        padding: 16px;
+    }
+
+    .proj .pgrid .card {
+        padding: 14px;
+    }
+
+    /* Cadres des images */
+    .image_can,
+    .image_can1,
+    .image_can11,
+    .image_robot,
+    .image-greenwall,
+    .project-video {
+        width: 100%;
+        max-width: 100%;
+        margin: 15px auto;
+    }
+
+    /* Images classiques */
+    .image_can img,
+    .image_robot img,
+    .image-greenwall img,
+    .image-medical img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Vidéos */
+    .project-video {
+        aspect-ratio: 16 / 9;
+        padding: 5px;
+    }
+
+    .project-video video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* Image CAN tournée */
+    .image_can1 {
+        aspect-ratio: 16 / 9;
+        padding: 5px;
+    }
+
+    .image_can1 img {
+        transform: rotate(-90deg) scale(1.05);
+        transition: none;
+    }
+
+    /* Autre image CAN tournée */
+    .image_can11 img {
+        transform: rotate(-90deg) scale(0.9);
+        max-height: 350px;
+        transition: none;
+    }
+
+    /* Désactiver les zooms au survol sur téléphone */
+    .image-greenwall img:hover,
+    .image-medical img:hover {
+        transform: none;
+    }
+}
